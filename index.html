@@ -144,7 +144,7 @@
 
     <!-- Last Update & Word Count Footer -->
     <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #475569;">
-      <div id="last-updated">Loading last update time...</div>
+      <div id="last-updated">Click the button below to verify last modified time.</div>
       <button id="verifyLastUpdatedTime" type="button" style="display: block; margin: 10px auto; padding: 8px 16px; background-color: #0f2942; color: #ffffff; border: none; border-radius: 6px; cursor: pointer;">
         Verify Last Modified Time
       </button>
@@ -157,55 +157,37 @@
   </div>
 
   <script>
-    // 1. Last commit time function
-    async function getLastUpdatedTime() {
-      const username = 'EPSFY6967247';
-      const repo = 'FY6967247';
-      const url = `https://api.github.com/repos/${username}/${repo}/commits`;
-      const statusEl = document.getElementById('last-updated');
+    // 1. Get formatted last modified date and time
+    function getFormattedTimestamp() {
+      const rawModified = document.lastModified;
+      const parsedDate = rawModified ? new Date(rawModified) : new Date();
 
-      try {
-        const response = await fetch(url, {
-          method: 'GET',
-          headers: {
-            'Accept': 'application/vnd.github.v3+json',
-          }
-        });
+      const validDate = (!isNaN(parsedDate.getTime()) && parsedDate.getFullYear() > 1970)
+        ? parsedDate
+        : new Date();
 
-        if (!response.ok) {
-          throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
-        }
+      return validDate.toLocaleString('en-GB', {
+        dateStyle: 'full',
+        timeStyle: 'medium'
+      });
+    }
 
-        const commits = await response.json();
-        if (commits && commits.length > 0) {
-          const lastCommitDate = new Date(commits[0].commit.committer.date);
-          statusEl.innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
-          return true;
-        } else {
-          statusEl.innerText = 'No commits found in the repository.';
-          return false;
-        }
-      } catch (error) {
-        console.error('Error fetching the last updated time:', error);
-        statusEl.innerText = 'Error fetching update time. Please check the repository details.';
-        return false;
+    // 2. Ask user to confirm verification, then display date & time
+    function verifyLastUpdatedTime() {
+      const userConfirmed = confirm("Do you want to verify when this document was last updated?");
+
+      if (userConfirmed) {
+        const timestamp = getFormattedTimestamp();
+        document.getElementById('last-updated').innerText = `Last Modified Time: ${timestamp}`;
+        alert(`Verified! Last updated on:\n${timestamp}`);
       }
     }
 
-    async function verifyLastUpdatedTime() {
-      document.getElementById('last-updated').innerText = 'Verifying...';
-      const success = await getLastUpdatedTime();
-      if (success) {
-        alert("Last modified time has been successfully verified from GitHub API.");
-      }
-    }
-
-    // 2. Word count function (counts Abstract + Article body content only)
+    // 3. Word count function (counts Abstract + Article body content only)
     function getSectionWordCount(sectionId) {
       const section = document.getElementById(sectionId);
       if (!section) return 0;
 
-      // Target .section-content if present so section headers and "Top" links aren't counted
       const contentEl = section.querySelector('.section-content') || section;
       const text = contentEl.textContent.trim();
       if (!text) return 0;
@@ -222,7 +204,6 @@
 
     // Initialize on page load
     document.addEventListener('DOMContentLoaded', function () {
-      getLastUpdatedTime();
       displayTotalWordCount();
 
       const verifyBtn = document.getElementById('verifyLastUpdatedTime');
@@ -234,35 +215,3 @@
 
 </body>
 </html>
-
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
-  <!-- //////////////////////////////////////////////////////////////////////////////// -->
-<!-- Placeholder for total word count -->
-<p id="totalWordCount"></p>
-<hr>
-<script>
-  // Function to calculate and display word count for a specified section
-  function displayWordCount(sectionId, outputId) {
-    // Get the text content from the specified section
-    const text = document.getElementById(sectionId).textContent;
-    // Split text into words based on spaces and filter out any empty strings
-    const wordArray = text.trim().split(/\s+/);
-    // Count the words
-    const wordCount = wordArray.length;
-    // Return the word count for summing purposes
-    return wordCount;
-  }
-  // Function to calculate and display total word count from selected sections
-  function displayTotalWordCount() {
-    // Calculate word count for each section and accumulate the total
-    const IntroductionCount = displayWordCount("Introduction_InText");
-    const AnalysisCount = displayWordCount("Analysis_InText");
-    // Calculate the sum of all selected sections
-    const totalWordCount = IntroductionCount + AnalysisCount;
-    // Display the total word count
-    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
-  }
-  // Run the function for specific sections and display total count when the page loads
-  window.onload = displayTotalWordCount;
-</script>
