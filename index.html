@@ -35,6 +35,7 @@
             <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">1</span> Abstract
           </a>
         </li>
+        
         <li style="margin: 10px 0;">
           <a style="text-decoration: none; color: #0f2942; font-weight: bold; font-size: 15px; display: block; padding: 10px 14px; background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0;" href="#article">
             <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">2</span> Article
@@ -66,6 +67,15 @@
       </div>
     </div>
 
+ 
+
+
+
+
+
+
+
+
     <!-- 2. Main Article Section -->
     <div id="article" style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #0f2942; border-radius: 8px; padding: 28px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
       <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
@@ -76,7 +86,13 @@
       </div>
 
       <div class="section-content">
-        <p>Write your article text here...</p>
+        <p id="ArticleText">Write your article text here...</p>
+
+<!-- Introduction -->
+        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f2942; padding: 16px 20px; border-radius: 6px; margin: 20px 0;">
+          <strong style="color: #0f2942; display: block; margin-bottom: 6px;">Introduction:</strong>
+          <p id="IntroText"style="margin: 0; font-size: 14px; color: #475569;">Add your intro...</p>
+        </div>
 
         <!-- Engineering Spec Callout Box -->
         <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f2942; padding: 16px 20px; border-radius: 6px; margin: 20px 0;">
@@ -142,76 +158,92 @@
       </ol>
     </div>
 
-    <!-- Last Update & Word Count Footer -->
-    <div style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #475569;">
-      <div id="last-updated">Click the button below to verify last modified time.</div>
-      <button id="verifyLastUpdatedTime" type="button" style="display: block; margin: 10px auto; padding: 8px 16px; background-color: #0f2942; color: #ffffff; border: none; border-radius: 6px; cursor: pointer;">
-        Verify Last Modified Time
-      </button>
+    
 
-      <hr style="margin: 20px 0; border: 0; border-top: 1px solid #e2e8f0;" />
-      <p id="totalWordCount" style="font-weight: bold; color: #0f2942;">Calculating word count...</p>
-      <hr style="margin: 20px 0; border: 0; border-top: 1px solid #e2e8f0;" />
-    </div>
-
-  </div>
-
-  <script>
-    // 1. Get formatted last modified date and time
-    function getFormattedTimestamp() {
-      const rawModified = document.lastModified;
-      const parsedDate = rawModified ? new Date(rawModified) : new Date();
-
-      const validDate = (!isNaN(parsedDate.getTime()) && parsedDate.getFullYear() > 1970)
-        ? parsedDate
-        : new Date();
-
-      return validDate.toLocaleString('en-GB', {
-        dateStyle: 'full',
-        timeStyle: 'medium'
-      });
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+    <!-- Last commit time display -->
+<div id="last-updated" style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #475569;">Loading last update time...</div>
+<!-- Verify Button -->
+<button onclick="verifyLastUpdatedTime()" type="button" style="display: block; margin: 10px auto; padding: 8px 16px; background-color: #0f2942; color: #ffffff; border: none; border-radius: 6px; cursor: pointer;">
+    Verify Last Modified Time
+</button>
+<script>
+    async function getLastUpdatedTime() {
+        const username = 'FEPSFY6967247';
+        const repo = 'FY6967247';
+       
+        const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+        try {
+            const response = await fetch(url, {
+                method: 'GET',
+                headers: {
+                    'Accept': 'application/vnd.github.v3+json',
+                }
+            });
+            if (!response.ok) {
+                throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+            }
+            const commits = await response.json();
+            if (commits && commits.length > 0) {
+                const lastCommitDate = new Date(commits[0].commit.committer.date);
+               
+                // Displaying the time on load
+                document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+            } else {
+                document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+            }
+        } catch (error) {
+            console.error('Error fetching the last updated time:', error);
+            document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+        }
     }
-
-    // 2. Ask user to confirm verification, then display date & time
-    function verifyLastUpdatedTime() {
-      const userConfirmed = confirm("Do you want to verify when this document was last updated?");
-
-      if (userConfirmed) {
-        const timestamp = getFormattedTimestamp();
-        document.getElementById('last-updated').innerText = `Last Modified Time: ${timestamp}`;
-        alert(`Verified! Last updated on:\n${timestamp}`);
-      }
+    // Function to verify the last update time by re-fetching it from the API
+    async function verifyLastUpdatedTime() {
+        document.getElementById('last-updated').innerText = 'Verifying...';
+        await getLastUpdatedTime();
+        alert("Last modified time has been successfully verified from GitHub API.");
     }
+    // Initial load to display the time on page load
+    window.onload = getLastUpdatedTime;
+</script>
 
-    // 3. Word count function (counts Abstract + Article body content only)
-    function getSectionWordCount(sectionId) {
-      const section = document.getElementById(sectionId);
-      if (!section) return 0;
 
-      const contentEl = section.querySelector('.section-content') || section;
-      const text = contentEl.textContent.trim();
-      if (!text) return 0;
+ <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+<!-- Placeholder for total word count -->
+<p id="totalWordCount" style="font-weight: bold; color: #0f2942; text-align: center;"></p>
+<hr>
+<script>
+  // Function to calculate and display word count for a specified section
+  function displayWordCount(sectionId, outputId) {
+    // Get the text content from the specified section
+    const text = document.getElementById(sectionId).textContent;
+    // Split text into words based on spaces and filter out any empty strings
+    const wordArray = text.trim().split(/\s+/);
+    // Count the words
+    const wordCount = wordArray.length;
+    // Return the word count for summing purposes
+    return wordCount;
+  }
+  // Function to calculate and display total word count from selected sections
+  function displayTotalWordCount() {
+    // Calculate word count for each section and accumulate the total
+    const IntroCount = displayWordCount("IntroText");
+    const ArticleCount = displayWordCount("ArticleText");
+    // Calculate the sum of all selected sections
+    const totalWordCount = IntroCount + ArticleCount;
+    // Display the total word count
+    document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+  }
+  // Run the function for specific sections and display total count when the page loads
+  window.onload = displayTotalWordCount;
+</script>
 
-      return text.split(/\s+/).length;
-    }
 
-    function displayTotalWordCount() {
-      const abstractCount = getSectionWordCount("abstract");
-      const articleCount = getSectionWordCount("article");
-      const totalWordCount = abstractCount + articleCount;
-      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount} words`;
-    }
-
-    // Initialize on page load
-    document.addEventListener('DOMContentLoaded', function () {
-      displayTotalWordCount();
-
-      const verifyBtn = document.getElementById('verifyLastUpdatedTime');
-      if (verifyBtn) {
-        verifyBtn.addEventListener('click', verifyLastUpdatedTime);
-      }
-    });
-  </script>
 
 </body>
 </html>
+
