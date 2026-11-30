@@ -1,162 +1,263 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
   <title>Aircraft Wing Flaps: Hydraulic Actuation Systems</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
-    html {
-      scroll-behavior: smooth;
+    /* Page background and typography */
+    body {
+      background-color: #EBF6FE;
+      font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+      color: #1f2933;
+      line-height: 1.65;
+      max-width: 920px;
+      margin: 25px auto;
+      padding: 0 20px;
+    }
+
+    /* Banner image */
+    .banner {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 18px;
+    }
+
+    /* Category label above title */
+    .category-tag {
+      display: inline-block;
+      background-color: #d4e9fc;
+      color: #004080;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      color: #002b49;
+      font-size: 28px;
+      margin-top: 4px;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      color: #4a5568;
+      font-size: 17px;
+      font-weight: normal;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      color: #002b49;
+      font-size: 20px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #c5ddf2;
+      margin: 24px 0;
+    }
+
+    a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Table of Contents & Data Tables */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0;
+      background-color: #ffffff;
+    }
+
+    table.toc {
+      width: 55%;
+    }
+
+    th, td {
+      border: 1px solid #cbd9e6;
+      text-align: left;
+      padding: 10px 14px;
+    }
+
+    th {
+      background-color: #002b49;
+      color: #ffffff;
+    }
+
+    /* Highlighted text blocks */
+    .abstract-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 14px 0;
+    }
+
+    .note-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-left: 5px solid #0056b3;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+
+    .principle-box {
+      background-color: #f4faff;
+      border: 1px solid #b8d8f5;
+      border-left: 5px solid #002b49;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+
+    .media-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 18px;
+      text-align: center;
+      margin: 16px 0;
+    }
+
+    .references-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 14px 20px;
+      margin: 14px 0;
+    }
+
+    /* Optional inline text highlight */
+    .highlight {
+      background-color: #d4e9fc;
+      padding: 2px 6px;
+      border-radius: 3px;
     }
   </style>
 </head>
-<body style="margin: 0; padding: 15px; background-color: #ffffff;">
 
-  <div style="font-family: 'Segoe UI', Arial, sans-serif; color: #1e293b; line-height: 1.7; max-width: 900px; margin: 0 auto; background-color: #ffffff;">
+<body>
 
-    <!-- University of Surrey Banner -->
-    <div style="width: 100%; text-align: center; padding: 15px 0; border-bottom: 4px solid #0f2942;">
-      <img style="width: 100%; max-width: 850px; height: auto; display: block; margin: 0 auto;" src="https://raw.githubusercontent.com/EPSFY6967247/FY6967247/main/WebBanner2026.png" alt="University of Surrey Logo" />
-    </div>
+  <!-- University Banner -->
+  <img class="banner" src="https://raw.githubusercontent.com/EPSFY6967247/FY6967247/main/WebBanner2026.png" alt="University of Surrey Logo">
 
-    <!-- Aerospace Hero Title Banner -->
-    <div style="background: linear-gradient(135deg, #0f2942 0%, #1e4976 100%); color: #ffffff; padding: 35px 30px; border-radius: 0 0 12px 12px; margin-bottom: 30px; box-shadow: 0 4px 12px rgba(15, 41, 66, 0.15);">
-      <span style="display: inline-block; background-color: #0284c7; color: #ffffff; font-size: 12px; font-weight: bold; letter-spacing: 1.2px; text-transform: uppercase; padding: 4px 12px; border-radius: 20px; margin-bottom: 12px;">Aerospace Engineering &amp; Flight Controls</span>
-      <h1 style="margin: 0 0 10px 0; font-size: 28px; line-height: 1.3; color: #ffffff;">Aircraft Wing Flaps: Hydraulic Actuation Systems &amp; Operational Mechanics</h1>
-      <p style="margin: 0; font-size: 15px; color: #cbd5e1;">An engineering overview of high-lift trailing-edge surfaces, hydraulic pressure distribution, and fail-safe flight control architecture.</p>
-    </div>
+  <!-- Title Header -->
+  <span class="category-tag">Aerospace Engineering &amp; Flight Controls</span>
+  <h1>Aircraft Wing Flaps: Hydraulic Actuation Systems &amp; Operational Mechanics</h1>
+  <h2 class="subtitle">An engineering overview of high-lift trailing-edge surfaces, hydraulic pressure distribution, and fail-safe flight control architecture.</h2>
 
-    <!-- Table of Contents Navigation Card -->
-    <div id="top" style="max-width: 680px; margin: 0 auto 35px auto; padding: 24px; background-color: #f8fafc; border: 1px solid #cbd5e1; border-top: 5px solid #0284c7; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.05);">
-      <h2 style="margin: 0 0 14px 0; color: #0f2942; font-size: 20px; border-bottom: 1px solid #e2e8f0; padding-bottom: 10px;">Table of Contents</h2>
-      <ol style="list-style-type: none; padding: 0; margin: 0;">
-        <li style="margin: 10px 0;">
-          <a style="text-decoration: none; color: #0f2942; font-weight: bold; font-size: 15px; display: block; padding: 10px 14px; background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0;" href="#abstract">
-            <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">1</span> Abstract
-          </a>
-        </li>
-        
-        <li style="margin: 10px 0;">
-          <a style="text-decoration: none; color: #0f2942; font-weight: bold; font-size: 15px; display: block; padding: 10px 14px; background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0;" href="#article">
-            <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">2</span> Article
-          </a>
-        </li>
-        <li style="margin: 10px 0;">
-          <a style="text-decoration: none; color: #0f2942; font-weight: bold; font-size: 15px; display: block; padding: 10px 14px; background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0;" href="#presentation">
-            <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">3</span> Presentation
-          </a>
-        </li>
-        <li style="margin: 10px 0;">
-          <a style="text-decoration: none; color: #0f2942; font-weight: bold; font-size: 15px; display: block; padding: 10px 14px; background: #ffffff; border-radius: 6px; border: 1px solid #e2e8f0;" href="#references">
-            <span style="background: #0f2942; color: #ffffff; padding: 2px 9px; border-radius: 4px; margin-right: 10px;">4</span> References
-          </a>
-        </li>
-      </ol>
-    </div>
+  <hr>
 
-    <!-- 1. Abstract Section -->
-    <div id="abstract" style="background: #f0f9ff; border-left: 6px solid #0284c7; border-radius: 8px; padding: 24px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-        <h2 style="margin: 0; color: #0f2942; font-size: 20px;">
-          <span style="background: #0284c7; color: #ffffff; padding: 3px 10px; border-radius: 5px; font-size: 14px; margin-right: 10px;">1</span>Abstract
-        </h2>
-        <a style="font-size: 12px; color: #0f2942; text-decoration: none; background: #ffffff; padding: 4px 10px; border-radius: 4px; border: 1px solid #bae6fd;" href="#top">&uarr; Top</a>
-      </div>
-      <div class="section-content">
-        <p style="margin: 0; font-style: italic; color: #334155;">Write your abstract here...</p>
-      </div>
-    </div>
+  <!-- Table of Contents -->
+  <table class="toc">
+    <tr>
+      <th colspan="2">Table of Contents</th>
+    </tr>
+    <tr>
+      <td style="width: 18%;"><b>1.0</b></td>
+      <td><a href="#Abstract">Abstract</a></td>
+    </tr>
+    <tr>
+      <td><b>2.0</b></td>
+      <td><a href="#Article">Article &amp; System Analysis</a></td>
+    </tr>
+    <tr>
+      <td><b>3.0</b></td>
+      <td><a href="#Presentation">Presentation &amp; Diagrams</a></td>
+    </tr>
+    <tr>
+      <td><b>4.0</b></td>
+      <td><a href="#References">References</a></td>
+    </tr>
+  </table>
 
- 
+  <!-- 1. Abstract -->
+  <h3 id="Abstract">1. Abstract</h3>
+  <div class="abstract-box">
+    <p style="margin: 0;">Write your abstract here...</p>
+  </div>
 
+  <hr>
 
+  <!-- 2. Main Article -->
+  <h3 id="Article">2. Article &amp; System Analysis</h3>
 
+  <div class="note-box">
+    <strong>Introduction</strong>
+    <p id="IntroText" style="margin-bottom: 0;">Add your intro...</p>
+  </div>
 
+  <p id="ArticleText">Write your article text here...</p>
 
+  <div class="principle-box">
+    <strong>Key Engineering Principle</strong>
+    <p style="margin-bottom: 0;">Add your key engineering principle or formula note here...</p>
+  </div>
 
+  <!-- Component Table -->
+  <table>
+    <tr>
+      <th style="width: 32%;">Component</th>
+      <th>Function</th>
+    </tr>
+    <tr>
+      <td><strong>Component 1</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 2</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 3</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 4</strong></td>
+      <td>Function description...</td>
+    </tr>
+  </table>
 
+  <hr>
 
-    <!-- 2. Main Article Section -->
-    <div id="article" style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #0f2942; border-radius: 8px; padding: 28px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h2 style="margin: 0; color: #0f2942; font-size: 22px;">
-          <span style="background: #0f2942; color: #ffffff; padding: 3px 10px; border-radius: 5px; font-size: 14px; margin-right: 10px;">2</span>Article
-        </h2>
-        <a style="font-size: 12px; color: #0f2942; text-decoration: none; background: #f8fafc; padding: 4px 10px; border-radius: 4px; border: 1px solid #cbd5e1;" href="#top">&uarr; Top</a>
-      </div>
+  <!-- 3. Presentation -->
+  <h3 id="Presentation">3. Presentation &amp; Diagrams</h3>
+  <div class="media-box">
+    <p style="margin-top: 0;"><strong>Audio-Enhanced Conference Presentation</strong></p>
+    <video src="ENG0018 Presentation.mp4" width="800" height="450" style="max-width: 100%; height: auto;" controls>
+    </video>
+  </div>
 
-      <div class="section-content">
-        <p id="ArticleText">Write your article text here...</p>
+  <hr>
 
-<!-- Introduction -->
-        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f2942; padding: 16px 20px; border-radius: 6px; margin: 20px 0;">
-          <strong style="color: #0f2942; display: block; margin-bottom: 6px;">Introduction:</strong>
-          <p id="IntroText"style="margin: 0; font-size: 14px; color: #475569;">Add your intro...</p>
-        </div>
+  <!-- 4. References -->
+  <h3 id="References">4. References</h3>
+  <div class="references-box">
+    <ol style="margin: 0; padding-left: 20px;">
+      <li>Author, A. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
+      <li>Author, B. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
+    </ol>
+  </div>
 
-        <!-- Engineering Spec Callout Box -->
-        <div style="background: #f8fafc; border: 1px solid #cbd5e1; border-left: 4px solid #0f2942; padding: 16px 20px; border-radius: 6px; margin: 20px 0;">
-          <strong style="color: #0f2942; display: block; margin-bottom: 6px;">Key Engineering Principle:</strong>
-          <p style="margin: 0; font-size: 14px; color: #475569;">Add your key engineering principle or formula note here...</p>
-        </div>
+  <hr>
 
-        <!-- Technical Component Table -->
-        <table style="width: 100%; border-collapse: collapse; margin: 20px 0; font-size: 14px;">
-          <thead>
-            <tr style="background-color: #0f2942; color: #ffffff; text-align: left;">
-              <th style="padding: 12px; border: 1px solid #0f2942;">Component</th>
-              <th style="padding: 12px; border: 1px solid #0f2942;">Function</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr style="background-color: #f8fafc;">
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1; font-weight: bold; color: #0f2942;">&nbsp;</td>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1;">&nbsp;</td>
-            </tr>
-            <tr>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1; font-weight: bold; color: #0f2942;">&nbsp;</td>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1;">&nbsp;</td>
-            </tr>
-            <tr style="background-color: #f8fafc;">
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1; font-weight: bold; color: #0f2942;">&nbsp;</td>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1;">&nbsp;</td>
-            </tr>
-            <tr>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1; font-weight: bold; color: #0f2942;">&nbsp;</td>
-              <td style="padding: 10px 12px; border: 1px solid #cbd5e1;">&nbsp;</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </div>
+  <!-- Paste your existing timestamp and word count code below this line -->
 
-    <!-- 3. Presentation Section -->
-    <div id="presentation" style="background: #ffffff; border: 1px solid #e2e8f0; border-top: 4px solid #0284c7; border-radius: 8px; padding: 28px; margin-bottom: 30px; box-shadow: 0 2px 8px rgba(0,0,0,0.04);">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px;">
-        <h2 style="margin: 0; color: #0f2942; font-size: 20px;">
-          <span style="background: #0284c7; color: #ffffff; padding: 3px 10px; border-radius: 5px; font-size: 14px; margin-right: 10px;">3</span>Presentation &amp; Diagrams
-        </h2>
-        <a style="font-size: 12px; color: #0f2942; text-decoration: none; background: #f8fafc; padding: 4px 10px; border-radius: 4px; border: 1px solid #cbd5e1;" href="#top">&uarr; Top</a>
-      </div>
-      <div style="background: #f8fafc; border: 2px dashed #94a3b8; border-radius: 8px; padding: 30px; text-align: center; color: #475569;">
-        <p style="margin: 0 0 8px 0; font-weight: bold; color: #0f2942;">Insert Hydraulic Circuit Diagram, Video, or Slides Here</p>
-        <p style="margin: 0; font-size: 14px;">Click inside this box and use <strong>Insert &gt; Image</strong> or <strong>Insert &gt; Media</strong> in HTML5 Editor to add your hydraulic schematic or presentation video.</p>
-      </div>
-    </div>
-
-    <!-- 4. References Section -->
-    <div id="references" style="background: #f8fafc; border: 1px solid #e2e8f0; border-top: 4px solid #64748b; border-radius: 8px; padding: 24px; margin-bottom: 30px;">
-      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;">
-        <h2 style="margin: 0; color: #0f2942; font-size: 20px;">
-          <span style="background: #64748b; color: #ffffff; padding: 3px 10px; border-radius: 5px; font-size: 14px; margin-right: 10px;">4</span>References
-        </h2>
-        <a style="font-size: 12px; color: #0f2942; text-decoration: none; background: #ffffff; padding: 4px 10px; border-radius: 4px; border: 1px solid #cbd5e1;" href="#top">&uarr; Top</a>
-      </div>
-      <ol style="margin: 0; padding-left: 20px; font-size: 14px; color: #475569;">
-        <li style="margin-bottom: 8px;">Add reference 1 here...</li>
-        <li style="margin-bottom: 8px;">Add reference 2 here...</li>
-      </ol>
-    </div>
+</body>
+</html>
 
     
 
