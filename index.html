@@ -1,109 +1,346 @@
-<p>&nbsp;</p>
-<!-- University Banner -->
-<p><img class="banner" src="https://raw.githubusercontent.com/EPSFY6967247/FY6967247/main/WebBanner2026.png" alt="University of Surrey Logo" /></p>
-<!-- Title Header -->
-<p><span class="category-tag">Aerospace Engineering &amp; Flight Controls</span></p>
-<h1>Aircraft Wing Flaps: Hydraulic Actuation Systems &amp; Operational Mechanics</h1>
-<h2 class="subtitle">An engineering overview of high-lift trailing-edge surfaces, hydraulic pressure distribution, and fail-safe flight control architecture.</h2>
-<hr /><!-- Table of Contents -->
-<table class="toc">
-<tbody>
-<tr>
-<th colspan="2">Table of Contents</th>
-</tr>
-<tr>
-<td style="width: 18%;"><strong>1.0</strong></td>
-<td><a href="#Abstract">Abstract</a></td>
-</tr>
-<tr>
-<td><strong>2.0</strong></td>
-<td><a href="#Article">Article &amp; System Analysis</a></td>
-</tr>
-<tr>
-<td><strong>3.0</strong></td>
-<td><a href="#Presentation">Presentation &amp; Diagrams</a></td>
-</tr>
-<tr>
-<td><strong>4.0</strong></td>
-<td><a href="#References">References</a></td>
-</tr>
-</tbody>
-</table>
-<!-- 1. Abstract -->
-<h3 id="Abstract">1. Abstract</h3>
-<div class="abstract-box">
-<p style="margin: 0;">Write your abstract here...</p>
-</div>
-<hr /><!-- 2. Main Article -->
-<h3 id="Article">2. Article &amp; System Analysis</h3>
-<div class="note-box"><strong>Introduction</strong>
-<p id="IntroText" style="margin-bottom: 0;">Add your intro...</p>
-</div>
-<p id="ArticleText"><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/AeroplaneLift.jpg" alt="AeroplaneLift" width="300" height="315" /></p>
-<p>&nbsp;</p>
-<p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/Linear_Rotary.jpg" alt="Linear_Rotary" width="490" height="321" /></p>
-<p>&nbsp;</p>
-<p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/LiftEquation.jpg" alt="Lift Equation" width="315" height="287" /></p>
-<p>&nbsp;</p>
-<p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/FowlerFlaps.jpg" alt="Fowler flaps" width="532" height="150" /></p>
-<div class="principle-box"><strong>Key Engineering Principle</strong>
-<p style="margin-bottom: 0;">Add your key engineering principle or formula note here...</p>
-</div>
-<!-- Component Table -->
-<table>
-<tbody>
-<tr>
-<th style="width: 32%;">Component</th>
-<th>Function</th>
-</tr>
-<tr>
-<td><strong>Component 1</strong></td>
-<td>Function description...</td>
-</tr>
-<tr>
-<td><strong>Component 2</strong></td>
-<td>Function description...</td>
-</tr>
-<tr>
-<td><strong>Component 3</strong></td>
-<td>Function description...</td>
-</tr>
-<tr>
-<td><strong>Component 4</strong></td>
-<td>Function description...</td>
-</tr>
-</tbody>
-</table>
-<hr /><!-- 3. Presentation -->
-<h3 id="Presentation">3. Presentation &amp; Diagrams</h3>
-<div class="media-box">
-<p style="margin-top: 0;"><strong>Audio-Enhanced Conference Presentation</strong></p>
-<video style="max-width: 100%; height: auto;" src="ENG0018 Presentation.mp4" controls="controls" width="800" height="450">
-    </video></div>
-<hr /><!-- 4. References -->
-<h3 id="References">4. References</h3>
-<div class="references-box">
-<ol style="margin: 0; padding-left: 20px;">
-<li>Author, A. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
-<li>Author, B. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
-</ol>
-</div>
-<hr /><!-- Paste your existing timestamp and word count code below this line --><!-- //////////////////////////////////////////////////////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- ////////////////////////////// Adding last update ////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- Last commit time display -->
-<div id="last-updated" style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #475569;">Loading last update time...</div>
-<!-- Verify Button -->
-<p><button style="display: block; margin: 10px auto; padding: 8px 16px; background-color: #0f2942; color: #ffffff; border: none; border-radius: 6px; cursor: pointer;" type="button"> Verify Last Modified Time </button></p>
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- ////////////////////////////// Word count function ////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- //////////////////////////////////////////////////////////////////////////////// -->
-<p>&nbsp;</p>
-<!-- Placeholder for total word count -->
-<p id="totalWordCount" style="font-weight: bold; color: #0f2942; text-align: center;">&nbsp;</p>
-<hr />
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Aircraft Wing Flaps: Hydraulic Actuation Systems</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <style>
+    /* Page background and typography */
+    body {
+      background-color: #EBF6FE;
+      font-family: 'Segoe UI', Calibri, Arial, sans-serif;
+      color: #1f2933;
+      line-height: 1.65;
+      max-width: 920px;
+      margin: 25px auto;
+      padding: 0 20px;
+    }
+
+    /* Banner image */
+    .banner {
+      width: 100%;
+      border-radius: 6px;
+      margin-bottom: 18px;
+    }
+
+    /* Category label above title */
+    .category-tag {
+      display: inline-block;
+      background-color: #d4e9fc;
+      color: #004080;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 4px 12px;
+      border-radius: 4px;
+      margin-bottom: 8px;
+    }
+
+    h1 {
+      color: #002b49;
+      font-size: 28px;
+      margin-top: 4px;
+      margin-bottom: 8px;
+      line-height: 1.3;
+    }
+
+    .subtitle {
+      color: #4a5568;
+      font-size: 17px;
+      font-weight: normal;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    h3 {
+      color: #002b49;
+      font-size: 20px;
+      margin-top: 28px;
+      margin-bottom: 12px;
+    }
+
+    hr {
+      border: 0;
+      border-top: 1px solid #c5ddf2;
+      margin: 24px 0;
+    }
+
+    a {
+      color: #0056b3;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    /* Table of Contents & Data Tables */
+    table {
+      border-collapse: collapse;
+      width: 100%;
+      margin: 16px 0;
+      background-color: #ffffff;
+    }
+
+    table.toc {
+      width: 55%;
+    }
+
+    th, td {
+      border: 1px solid #cbd9e6;
+      text-align: left;
+      padding: 10px 14px;
+    }
+
+    th {
+      background-color: #002b49;
+      color: #ffffff;
+    }
+
+    /* Highlighted text blocks */
+    .abstract-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 16px 20px;
+      margin: 14px 0;
+    }
+
+    .note-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-left: 5px solid #0056b3;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+
+    .principle-box {
+      background-color: #f4faff;
+      border: 1px solid #b8d8f5;
+      border-left: 5px solid #002b49;
+      border-radius: 6px;
+      padding: 14px 18px;
+      margin: 16px 0;
+    }
+
+    .media-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 18px;
+      text-align: center;
+      margin: 16px 0;
+    }
+
+    .references-box {
+      background-color: #ffffff;
+      border: 1px solid #cbd9e6;
+      border-radius: 6px;
+      padding: 14px 20px;
+      margin: 14px 0;
+    }
+
+    /* Optional inline text highlight */
+    .highlight {
+      background-color: #d4e9fc;
+      padding: 2px 6px;
+      border-radius: 3px;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- University Banner -->
+  <img class="banner" src="https://raw.githubusercontent.com/EPSFY6967247/FY6967247/main/WebBanner2026.png" alt="University of Surrey Logo">
+
+  <!-- Title Header -->
+  <span class="category-tag">Aerospace Engineering &amp; Flight Controls</span>
+  <h1>Aircraft Wing Flaps: Hydraulic Actuation Systems &amp; Operational Mechanics</h1>
+  <h2 class="subtitle">An engineering overview of high-lift trailing-edge surfaces, hydraulic pressure distribution, and fail-safe flight control architecture.</h2>
+
+  <hr>
+
+  <!-- Table of Contents -->
+  <table class="toc">
+    <tr>
+      <th colspan="2">Table of Contents</th>
+    </tr>
+    <tr>
+      <td style="width: 18%;"><b>1.0</b></td>
+      <td><a href="#Abstract">Abstract</a></td>
+    </tr>
+    <tr>
+      <td><b>2.0</b></td>
+      <td><a href="#Article">Article &amp; System Analysis</a></td>
+    </tr>
+    <tr>
+      <td><b>3.0</b></td>
+      <td><a href="#Presentation">Presentation &amp; Diagrams</a></td>
+    </tr>
+    <tr>
+      <td><b>4.0</b></td>
+      <td><a href="#References">References</a></td>
+    </tr>
+  </table>
+
+  <!-- 1. Abstract -->
+  <h3 id="Abstract">1. Abstract</h3>
+  <div class="abstract-box">
+    <p style="margin: 0;">Write your abstract here...</p>
+  </div>
+
+  <hr>
+
+  <!-- 2. Main Article -->
+  <h3 id="Article">2. Article &amp; System Analysis</h3>
+
+  <div class="note-box">
+    <strong>Introduction</strong>
+    <p id="IntroText" style="margin-bottom: 0;">Add your intro...</p>
+  </div>
+
+  <p id="ArticleText">Write your article text here...</p>
+
+  <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/AeroplaneLift.jpg" alt="AeroplaneLift" width="300" height="315"></p>
+  <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/Linear_Rotary.jpg" alt="Linear_Rotary" width="490" height="321"></p>
+  <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/LiftEquation.jpg" alt="Lift Equation" width="315" height="287"></p>
+  <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/FowlerFlaps.jpg" alt="Fowler flaps" width="532" height="150"></p>
+
+  <div class="principle-box">
+    <strong>Key Engineering Principle</strong>
+    <p style="margin-bottom: 0;">Add your key engineering principle or formula note here...</p>
+  </div>
+
+  <!-- Component Table -->
+  <table>
+    <tr>
+      <th style="width: 32%;">Component</th>
+      <th>Function</th>
+    </tr>
+    <tr>
+      <td><strong>Component 1</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 2</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 3</strong></td>
+      <td>Function description...</td>
+    </tr>
+    <tr>
+      <td><strong>Component 4</strong></td>
+      <td>Function description...</td>
+    </tr>
+  </table>
+
+  <hr>
+
+  <!-- 3. Presentation -->
+  <h3 id="Presentation">3. Presentation &amp; Diagrams</h3>
+  <div class="media-box">
+    <p style="margin-top: 0;"><strong>Audio-Enhanced Conference Presentation</strong></p>
+    <video src="ENG0018 Presentation.mp4" width="800" height="450" style="max-width: 100%; height: auto;" controls>
+    </video>
+  </div>
+
+  <hr>
+
+  <!-- 4. References -->
+  <h3 id="References">4. References</h3>
+  <div class="references-box">
+    <ol style="margin: 0; padding-left: 20px;">
+      <li>Author, A. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
+      <li>Author, B. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
+    </ol>
+  </div>
+
+  <hr>
+
+  <!-- Paste your existing timestamp and word count code below this line -->
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Adding last update ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- Last commit time display -->
+  <div id="last-updated" style="text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #e2e8f0; font-size: 14px; color: #475569;">Loading last update time...</div>
+  <!-- Verify Button -->
+  <button onclick="verifyLastUpdatedTime()" type="button" style="display: block; margin: 10px auto; padding: 8px 16px; background-color: #0f2942; color: #ffffff; border: none; border-radius: 6px; cursor: pointer;">
+      Verify Last Modified Time
+  </button>
+  <script>
+      async function getLastUpdatedTime() {
+          const username = 'FEPSFY6967247';
+          const repo = 'FY6967247';
+         
+          const url = `https://api.github.com/repos/${username}/${repo}/commits`;
+          try {
+              const response = await fetch(url, {
+                  method: 'GET',
+                  headers: {
+                      'Accept': 'application/vnd.github.v3+json',
+                  }
+              });
+              if (!response.ok) {
+                  throw new Error(`Error fetching data: ${response.status} - ${response.statusText}`);
+              }
+              const commits = await response.json();
+              if (commits && commits.length > 0) {
+                  const lastCommitDate = new Date(commits[0].commit.committer.date);
+                 
+                  // Displaying the time on load
+                  document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+              } else {
+                  document.getElementById('last-updated').innerText = 'No commits found in the repository.';
+              }
+          } catch (error) {
+              console.error('Error fetching the last updated time:', error);
+              document.getElementById('last-updated').innerText = 'Error fetching update time. Please check the repository details.';
+          }
+      }
+      // Function to verify the last update time by re-fetching it from the API
+      async function verifyLastUpdatedTime() {
+          document.getElementById('last-updated').innerText = 'Verifying...';
+          await getLastUpdatedTime();
+          alert("Last modified time has been successfully verified from GitHub API.");
+      }
+      // Initial load to display the time on page load
+      window.onload = getLastUpdatedTime;
+  </script>
+
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- ////////////////////////////// Word count function ////////////////////////////// -->
+  <!-- //////////////////////////////////////////////////////////////////////////////// -->
+  <!-- Placeholder for total word count -->
+  <p id="totalWordCount" style="font-weight: bold; color: #0f2942; text-align: center;"></p>
+  <hr>
+  <script>
+    // Function to calculate and display word count for a specified section
+    function displayWordCount(sectionId, outputId) {
+      // Get the text content from the specified section
+      const text = document.getElementById(sectionId).textContent;
+      // Split text into words based on spaces and filter out any empty strings
+      const wordArray = text.trim().split(/\s+/);
+      // Count the words
+      const wordCount = wordArray.length;
+      // Return the word count for summing purposes
+      return wordCount;
+    }
+    // Function to calculate and display total word count from selected sections
+    function displayTotalWordCount() {
+      // Calculate word count for each section and accumulate the total
+      const IntroCount = displayWordCount("IntroText");
+      const ArticleCount = displayWordCount("ArticleText");
+      // Calculate the sum of all selected sections
+      const totalWordCount = IntroCount + ArticleCount;
+      // Display the total word count
+      document.getElementById("totalWordCount").innerText = `Total word count: ${totalWordCount}`;
+    }
+    // Run the function for specific sections and display total count when the page loads
+    window.onload = displayTotalWordCount;
+  </script>
+
+</body>
+</html>
