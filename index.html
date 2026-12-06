@@ -142,6 +142,13 @@
       border-radius: 6px;
       padding: 14px 20px;
       margin: 14px 0;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    .references-box a {
+      overflow-wrap: break-word;
+      word-break: break-word;
     }
 
     .references-box li {
@@ -216,28 +223,28 @@
     <p>A boat floats because it has a large surface area, this will cause the water pressure under the boat to be higher than the pressure above pushing down. When a wing moves through air, the wing shape causes a lower pressure to be created above it and a higher pressure below it, therefore we have lift. This is Bernoulli's Principle.</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/AeroplaneLift.jpg" alt="AeroplaneLift" width="300" height="315"></p>
-    <p style="font-size: 12px; color: #4a5568;">Figure 1: <a href="https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/" target="_blank" rel="noopener">https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/</a></p>
+    <p style="font-size: 12px; color: #4a5568; overflow-wrap: break-word;">Figure 1: <a href="https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/" target="_blank" rel="noopener">https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/</a></p>
 
     <p>The wings of a commercial aeroplane face a massive design contradiction. At cruising altitude, you want streamline, compact wings to minimize drag and save fuel. However, when it's time to take off or land on a runway, the plane has to slow right down <a href="#ref-anderson2016">(Anderson, 2016)</a>. Slowing down drastically reduces the upward lift force. To make up for this drop in lift without worrying about the efficiency of fuel at high altitudes, engineers needed a way to increase the wing's surface area temporarily and curvature when wanted.</p>
 
     <p>The wing can be reshaped mid-flight by extending large panels from the back edge, called trailing-edge flaps, these flaps are movable, hinged flaps that are mounted along the rear (trailing) edge of an aircraft's wing, typically inboard between the main aircraft body and the primary flight control surfaces <a href="#ref-ivao">(International Virtual Aviation Organisation, no date)</a>. Pushing these panels out into freezing, hurricane-force airflow creates massive aerodynamic drag. Simple cables or basic gears would snap or jam under that kind of load on a big aircraft <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>. Instead, engineers pair hydraulics (for raw power) with mechanical linkages (for precise guidance and locking).</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/Linear_Rotary.jpg" alt="Linear_Rotary" width="490" height="321"></p>
-    <p style="font-size: 12px; color: #4a5568;">Figure 2: <a href="https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624" target="_blank" rel="noopener">https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624</a></p>
+    <p style="font-size: 12px; color: #4a5568; overflow-wrap: break-word;">Figure 2: <a href="https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624" target="_blank" rel="noopener">https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624</a></p>
 
     <p><strong>The Physics: Why Wings Need to Change Shape</strong></p>
 
     <p>A commercial airliner can weigh up to 575,000 kg (Airbus 380-800 when it&rsquo;s fully loaded) <a href="#ref-airbus2020">(Airbus, 2020)</a>. For steady flight, upward lift has to equal that downward weight (L=W). Looking at the standard lift equation, see figure 3. Lift relies heavily on three things, Airspeed, Wing Surface Area, and the Lift Coefficient Which is largely driven by the wing&rsquo;s curvature (camber), the wing camber is the curvature of a wing's cross-section (airfoil) from the leading edge to the trailing edge, and angle of attack <a href="#ref-raymer2012">(Raymer, 2012)</a>.</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/LiftEquationWhite.jpg" alt="LiftequationWhite" width="380" height="343"></p>
-    <p style="font-size: 12px; color: #4a5568;">Figure 3: <a href="https://www.onemetre.net/Design/Lift/Lift.htm" target="_blank" rel="noopener">https://www.onemetre.net/Design/Lift/Lift.htm</a></p>
+    <p style="font-size: 12px; color: #4a5568; overflow-wrap: break-word;">Figure 3: <a href="https://www.onemetre.net/Design/Lift/Lift.htm" target="_blank" rel="noopener">https://www.onemetre.net/Design/Lift/Lift.htm</a></p>
 
     <p>When a plane slows down to land, v^2 drops very quickly. If the wing stayed in its flat, high-speed cruise shape, the airflow would separate from the top surface, causing a sudden, dangerous loss of lift, an aerodynamic stall <a href="#ref-anderson2017">(Anderson, 2017)</a>.</p>
 
     <p>To stop this from happening, pilots deploy Fowler flaps, they are called Fowler flaps because they were named after Harlan Davey Fowler who is an American aerospace engineer who invented and patented the design <a href="#ref-fowler1921">(Fowler, 1921)</a>. Rather than just hinging downward like a door, Fowler flaps slide backward along curved tracks before tilting down, this is to maximize lift during take-off and landing <a href="#ref-anderson2016">(Anderson, 2016)</a>. Sliding backward increases the wing's surface area (S), and tilting down increases its lift coefficient (C_L). By boosting both S and C_L, the wing generates enough lift to counteract the drop in v^2, letting the aircraft fly safely at much lower speeds.</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/FowlerFlaps.jpg" alt="Fowler flaps" width="532" height="150"></p>
-    <p style="font-size: 12px; color: #4a5568;">Figure 4: <a href="https://aerotoolbox.com/aircraft-flaps/" target="_blank" rel="noopener">https://aerotoolbox.com/aircraft-flaps/</a></p>
+    <p style="font-size: 12px; color: #4a5568; overflow-wrap: break-word;">Figure 4: <a href="https://aerotoolbox.com/aircraft-flaps/" target="_blank" rel="noopener">https://aerotoolbox.com/aircraft-flaps/</a></p>
 
     <p><strong>The Hydraulic System: Providing the Muscle</strong></p>
 
