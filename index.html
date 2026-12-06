@@ -5,6 +5,10 @@
   <title>Aircraft Wing Flaps: Hydraulic Actuation Systems</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
     /* Page background and typography */
     body {
       background-color: #EBF6FE;
@@ -140,6 +144,17 @@
       margin: 14px 0;
     }
 
+    .references-box li {
+      margin-bottom: 10px;
+      padding: 4px 6px;
+      border-radius: 4px;
+      transition: background-color 0.3s ease;
+    }
+
+    .references-box li:target {
+      background-color: #d4e9fc;
+    }
+
     /* Optional inline text highlight */
     .highlight {
       background-color: #d4e9fc;
@@ -203,46 +218,46 @@
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/AeroplaneLift.jpg" alt="AeroplaneLift" width="300" height="315"></p>
     <p style="font-size: 12px; color: #4a5568;">Figure 1: <a href="https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/" target="_blank" rel="noopener">https://www.linkedin.com/posts/mechanicl-engineering-world_how-airplanes-fly-fluid-mechanics-behind-activity-7361976094792536067-5fGs/</a></p>
 
-    <p>The wings of a commercial aeroplane face a massive design contradiction. At cruising altitude, you want streamline, compact wings to minimize drag and save fuel. However, when it's time to take off or land on a runway, the plane has to slow right down (Anderson, 2016). Slowing down drastically reduces the upward lift force. To make up for this drop in lift without worrying about the efficiency of fuel at high altitudes, engineers needed a way to increase the wing's surface area temporarily and curvature when wanted.</p>
+    <p>The wings of a commercial aeroplane face a massive design contradiction. At cruising altitude, you want streamline, compact wings to minimize drag and save fuel. However, when it's time to take off or land on a runway, the plane has to slow right down <a href="#ref-anderson2016">(Anderson, 2016)</a>. Slowing down drastically reduces the upward lift force. To make up for this drop in lift without worrying about the efficiency of fuel at high altitudes, engineers needed a way to increase the wing's surface area temporarily and curvature when wanted.</p>
 
-    <p>The wing can be reshaped mid-flight by extending large panels from the back edge, called trailing-edge flaps, these flaps are movable, hinged flaps that are mounted along the rear (trailing) edge of an aircraft's wing, typically inboard between the main aircraft body and the primary flight control surfaces (International Virtual Aviation Organisation, no date). Pushing these panels out into freezing, hurricane-force airflow creates massive aerodynamic drag. Simple cables or basic gears would snap or jam under that kind of load on a big aircraft (Moir and Seabridge, 2008). Instead, engineers pair hydraulics (for raw power) with mechanical linkages (for precise guidance and locking).</p>
+    <p>The wing can be reshaped mid-flight by extending large panels from the back edge, called trailing-edge flaps, these flaps are movable, hinged flaps that are mounted along the rear (trailing) edge of an aircraft's wing, typically inboard between the main aircraft body and the primary flight control surfaces <a href="#ref-ivao">(International Virtual Aviation Organisation, no date)</a>. Pushing these panels out into freezing, hurricane-force airflow creates massive aerodynamic drag. Simple cables or basic gears would snap or jam under that kind of load on a big aircraft <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>. Instead, engineers pair hydraulics (for raw power) with mechanical linkages (for precise guidance and locking).</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/Linear_Rotary.jpg" alt="Linear_Rotary" width="490" height="321"></p>
     <p style="font-size: 12px; color: #4a5568;">Figure 2: <a href="https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624" target="_blank" rel="noopener">https://www.researchgate.net/figure/a-Aircraft-landing-gear-controlled-by-linear-hydraulic-actuator-b-Aircraft-wing_fig2_330713624</a></p>
 
     <p><strong>The Physics: Why Wings Need to Change Shape</strong></p>
 
-    <p>A commercial airliner can weigh up to 575,000 kg (Airbus 380-800 when it&rsquo;s fully loaded) (Airbus, 2020). For steady flight, upward lift has to equal that downward weight (L=W). Looking at the standard lift equation, see figure 3. Lift relies heavily on three things, Airspeed, Wing Surface Area, and the Lift Coefficient Which is largely driven by the wing&rsquo;s curvature (camber), the wing camber is the curvature of a wing's cross-section (airfoil) from the leading edge to the trailing edge, and angle of attack (Raymer, 2012).</p>
+    <p>A commercial airliner can weigh up to 575,000 kg (Airbus 380-800 when it&rsquo;s fully loaded) <a href="#ref-airbus2020">(Airbus, 2020)</a>. For steady flight, upward lift has to equal that downward weight (L=W). Looking at the standard lift equation, see figure 3. Lift relies heavily on three things, Airspeed, Wing Surface Area, and the Lift Coefficient Which is largely driven by the wing&rsquo;s curvature (camber), the wing camber is the curvature of a wing's cross-section (airfoil) from the leading edge to the trailing edge, and angle of attack <a href="#ref-raymer2012">(Raymer, 2012)</a>.</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/LiftEquationWhite.jpg" alt="LiftequationWhite" width="380" height="343"></p>
     <p style="font-size: 12px; color: #4a5568;">Figure 3: <a href="https://www.onemetre.net/Design/Lift/Lift.htm" target="_blank" rel="noopener">https://www.onemetre.net/Design/Lift/Lift.htm</a></p>
 
-    <p>When a plane slows down to land, v^2 drops very quickly. If the wing stayed in its flat, high-speed cruise shape, the airflow would separate from the top surface, causing a sudden, dangerous loss of lift, an aerodynamic stall (Anderson, 2017).</p>
+    <p>When a plane slows down to land, v^2 drops very quickly. If the wing stayed in its flat, high-speed cruise shape, the airflow would separate from the top surface, causing a sudden, dangerous loss of lift, an aerodynamic stall <a href="#ref-anderson2017">(Anderson, 2017)</a>.</p>
 
-    <p>To stop this from happening, pilots deploy Fowler flaps, they are called Fowler flaps because they were named after Harlan Davey Fowler who is an American aerospace engineer who invented and patented the design (Fowler, 1921). Rather than just hinging downward like a door, Fowler flaps slide backward along curved tracks before tilting down, this is to maximize lift during take-off and landing (Anderson, 2016). Sliding backward increases the wing's surface area (S), and tilting down increases its lift coefficient (C_L). By boosting both S and C_L, the wing generates enough lift to counteract the drop in v^2, letting the aircraft fly safely at much lower speeds.</p>
+    <p>To stop this from happening, pilots deploy Fowler flaps, they are called Fowler flaps because they were named after Harlan Davey Fowler who is an American aerospace engineer who invented and patented the design <a href="#ref-fowler1921">(Fowler, 1921)</a>. Rather than just hinging downward like a door, Fowler flaps slide backward along curved tracks before tilting down, this is to maximize lift during take-off and landing <a href="#ref-anderson2016">(Anderson, 2016)</a>. Sliding backward increases the wing's surface area (S), and tilting down increases its lift coefficient (C_L). By boosting both S and C_L, the wing generates enough lift to counteract the drop in v^2, letting the aircraft fly safely at much lower speeds.</p>
 
     <p><img src="https://raw.githubusercontent.com/FEPSFY6967247/FY6967247/main/FowlerFlaps.jpg" alt="Fowler flaps" width="532" height="150"></p>
     <p style="font-size: 12px; color: #4a5568;">Figure 4: <a href="https://aerotoolbox.com/aircraft-flaps/" target="_blank" rel="noopener">https://aerotoolbox.com/aircraft-flaps/</a></p>
 
     <p><strong>The Hydraulic System: Providing the Muscle</strong></p>
 
-    <p>Pushing a Fowler flap out into a 277.8 km/h wind requires immense force. Hydraulics are used because they have an amazing power-to-weight ratio (Moir and Seabridge, 2008).</p>
+    <p>Pushing a Fowler flap out into a 277.8 km/h wind requires immense force. Hydraulics are used because they have an amazing power-to-weight ratio <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>.</p>
 
-    <p>It works in three main stages: pressurisation, valve control, and power conversion. First, engine-driven pumps squeeze hydraulic fluid to a massive pressure of 20.68 MPa to 34.47 MPa (Moir and Seabridge, 2008). Next, when the pilot pulls the flap lever, electronic signals open valves that send this high-pressure fluid through heavy-duty pipes into the wings. Finally, the fluid hits a central hydraulic motor called a Power Drive Unit (PDU), forcing it to spin and turning that fluid pressure into rotational movement (Moir and Seabridge, 2008). Once the control valves close, the trapped fluid locks the flaps firmly in place against the wind (Federal Aviation Administration, 2018).</p>
+    <p>It works in three main stages: pressurisation, valve control, and power conversion. First, engine-driven pumps squeeze hydraulic fluid to a massive pressure of 20.68 MPa to 34.47 MPa <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>. Next, when the pilot pulls the flap lever, electronic signals open valves that send this high-pressure fluid through heavy-duty pipes into the wings. Finally, the fluid hits a central hydraulic motor called a Power Drive Unit (PDU), forcing it to spin and turning that fluid pressure into rotational movement <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>. Once the control valves close, the trapped fluid locks the flaps firmly in place against the wind <a href="#ref-faa2018">(Federal Aviation Administration, 2018)</a>.</p>
 
     <p><strong>The Mechanical System: Guiding the Movement</strong></p>
 
-    <p>The spinning power drive system uses long metal shafts called torque tubes that run down the length of the wing's trailing edge, feeding power into heavy-duty gearboxes and ballscrews&mdash;low-friction rods that convert rotary motion into linear motion&mdash;at each flap section (Pfennig and Thielecke, 2011).</p>
+    <p>The spinning power drive system uses long metal shafts called torque tubes that run down the length of the wing's trailing edge, feeding power into heavy-duty gearboxes and ballscrews&mdash;low-friction rods that convert rotary motion into linear motion&mdash;at each flap section <a href="#ref-pfennig2011">(Pfennig and Thielecke, 2011)</a>.</p>
 
-    <p>As these rods spin, they push rollers along curved metal rails, forcing the flaps to follow an exact backward-and-downward arc to the angle the pilot selected (Moir and Seabridge, 2008).</p>
+    <p>As these rods spin, they push rollers along curved metal rails, forcing the flaps to follow an exact backward-and-downward arc to the angle the pilot selected <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>.</p>
 
     <p><strong>Redundancy and the Weight Penalty</strong></p>
 
-    <p>Because losing control of the plane&rsquo;s flaps during landing is critical, engineers build strict fail-safes into both halves of the system. On the hydraulic side, airliners run three independent fluid loops, so another takes over if one pump fails (Moir and Seabridge, 2008).</p>
+    <p>Because losing control of the plane&rsquo;s flaps during landing is critical, engineers build strict fail-safes into both halves of the system. On the hydraulic side, airliners run three independent fluid loops, so another takes over if one pump fails <a href="#ref-moir2008">(Moir and Seabridge, 2008)</a>.</p>
 
-    <p>On the mechanical side, sensors constantly monitor both wings. If a torque tube snaps or a flap jams, they detect the uneven movement within milliseconds and trigger wingtip brakes to freeze the working wing, so the plane doesn't roll uncontrollably (Belmonte, Dalla Vedova and Quattrocchi, 2019).</p>
+    <p>On the mechanical side, sensors constantly monitor both wings. If a torque tube snaps or a flap jams, they detect the uneven movement within milliseconds and trigger wingtip brakes to freeze the working wing, so the plane doesn't roll uncontrollably <a href="#ref-belmonte2019">(Belmonte, Dalla Vedova and Quattrocchi, 2019)</a>.</p>
 
-    <p>However, all this hardware, fluid, and steel adds hundreds of kilograms of mass to the aircraft, increasing drag and burning more fuel at cruise (Megson, 2017). To make the aircraft more efficient, aerospace engineers now use lightweight carbon-fibre composites for flap panels and tracks (Megson, 2017).</p>
+    <p>However, all this hardware, fluid, and steel adds hundreds of kilograms of mass to the aircraft, increasing drag and burning more fuel at cruise <a href="#ref-megson2017">(Megson, 2017)</a>. To make the aircraft more efficient, aerospace engineers now use lightweight carbon-fibre composites for flap panels and tracks <a href="#ref-megson2017">(Megson, 2017)</a>.</p>
   </div>
 
   <hr>
@@ -261,8 +276,17 @@
   <h3 id="References">4. References</h3>
   <div class="references-box">
     <ol style="margin: 0; padding-left: 20px;">
-      <li>Author, A. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
-      <li>Author, B. (Year). Title of source. <a href="https://example.com" target="_blank" rel="noopener">Link to source</a></li>
+      <li id="ref-airbus2020"><strong>Airbus</strong> (2020) <a href="https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380" target="_blank" rel="noopener"><em>A380 Aircraft Characteristics: Airport and Maintenance Planning</em></a>. Blagnac: Airbus SAS. Available at: <a href="https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380" target="_blank" rel="noopener">https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-anderson2016"><strong>Anderson, J.D.</strong> (2016) <a href="https://www.mheducation.com/highered/product/introduction-flight-anderson/M9780078027673.html" target="_blank" rel="noopener"><em>Introduction to Flight</em></a>. 8th edn. New York: McGraw-Hill Education. Available at: <a href="https://www.mheducation.com/highered/product/introduction-flight-anderson/M9780078027673.html" target="_blank" rel="noopener">https://www.mheducation.com/highered/product/introduction-flight-anderson/M9780078027673.html</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-anderson2017"><strong>Anderson, J.D.</strong> (2017) <a href="https://books.google.com/books/about/Fundamentals_of_Aerodynamics.html?id=_7VLjwEACAAJ" target="_blank" rel="noopener"><em>Fundamentals of Aerodynamics</em></a>. 6th edn. New York: McGraw-Hill Education. Available at: <a href="https://books.google.com/books/about/Fundamentals_of_Aerodynamics.html?id=_7VLjwEACAAJ" target="_blank" rel="noopener">https://books.google.com/books/about/Fundamentals_of_Aerodynamics.html?id=_7VLjwEACAAJ</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-belmonte2019"><strong>Belmonte, D., Dalla Vedova, M.D.L. and Quattrocchi, G.</strong> (2019) <a href="https://www.researchgate.net/publication/337978182_A_new_active_asymmetry_monitoring_and_control_technique_applied_to_critical_aircraft_flap_control_system_failures" target="_blank" rel="noopener">'A new active asymmetry monitoring and control technique applied to critical aircraft flap control system failures'</a>, <em>International Journal of Mechanics and Control</em>, 20(1), pp. 3&ndash;12. Available at: <a href="https://www.researchgate.net/publication/337978182_A_new_active_asymmetry_monitoring_and_control_technique_applied_to_critical_aircraft_flap_control_system_failures" target="_blank" rel="noopener">https://www.researchgate.net/publication/337978182_A_new_active_asymmetry_monitoring_and_control_technique_applied_to_critical_aircraft_flap_control_system_failures</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-faa2018"><strong>Federal Aviation Administration</strong> (2018) <a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/media/amt_airframe_hb_vol_2.pdf" target="_blank" rel="noopener"><em>Aviation Maintenance Technician Handbook &ndash; Airframe</em></a> (FAA-H-8083-31A). Volume 2. Washington, DC: U.S. Department of Transportation. Available at: <a href="https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/media/amt_airframe_hb_vol_2.pdf" target="_blank" rel="noopener">https://www.faa.gov/regulations_policies/handbooks_manuals/aviation/media/amt_airframe_hb_vol_2.pdf</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-fowler1921"><strong>Fowler, H.D.</strong> (1921) <a href="https://patents.google.com/patent/US1392005A/en" target="_blank" rel="noopener"><em>Variable-Area Wing</em></a>. U.S. Patent No. 1,392,005. Washington, DC: U.S. Patent and Trademark Office. Available at: <a href="https://patents.google.com/patent/US1392005A/en" target="_blank" rel="noopener">https://patents.google.com/patent/US1392005A/en</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-ivao"><strong>International Virtual Aviation Organisation</strong> (no date) <a href="https://wiki.ivao.aero/en/home/training/documentation/Flaps" target="_blank" rel="noopener"><em>Flaps</em></a>. Available at: <a href="https://wiki.ivao.aero/en/home/training/documentation/Flaps" target="_blank" rel="noopener">https://wiki.ivao.aero/en/home/training/documentation/Flaps</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-megson2017"><strong>Megson, T.H.G.</strong> (2017) <a href="https://www.sciencedirect.com/book/9780081009147/aircraft-structures-for-engineering-students" target="_blank" rel="noopener"><em>Aircraft Structures for Engineering Students</em></a>. 6th edn. Oxford: Butterworth-Heinemann. Available at: <a href="https://www.sciencedirect.com/book/9780081009147/aircraft-structures-for-engineering-students" target="_blank" rel="noopener">https://www.sciencedirect.com/book/9780081009147/aircraft-structures-for-engineering-students</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-moir2008"><strong>Moir, I. and Seabridge, A.</strong> (2008) <a href="https://onlinelibrary.wiley.com/doi/book/10.1002/9780470770931" target="_blank" rel="noopener"><em>Aircraft Systems: Mechanical, Electrical, and Avionics Subsystems Integration</em></a>. 3rd edn. Chichester: John Wiley &amp; Sons. Available at: <a href="https://onlinelibrary.wiley.com/doi/book/10.1002/9780470770931" target="_blank" rel="noopener">https://onlinelibrary.wiley.com/doi/book/10.1002/9780470770931</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-pfennig2011"><strong>Pfennig, M. and Thielecke, F.</strong> (2011) <a href="https://doi.org/10.1243/09544100JAERO857" target="_blank" rel="noopener">'A knowledge-based approach for design and modelling of high lift actuation systems'</a>, <em>Proceedings of the Institution of Mechanical Engineers, Part G: Journal of Aerospace Engineering</em>, 225(3), pp. 302&ndash;311. Available at: <a href="https://doi.org/10.1243/09544100JAERO857" target="_blank" rel="noopener">https://doi.org/10.1243/09544100JAERO857</a> (Accessed: 3 December 2026).</li>
+      <li id="ref-raymer2012"><strong>Raymer, D.P.</strong> (2012) <a href="https://arc.aiaa.org/doi/book/10.2514/4.869112" target="_blank" rel="noopener"><em>Aircraft Design: A Conceptual Approach</em></a>. 5th edn. Reston, VA: American Institute of Aeronautics and Astronautics. Available at: <a href="https://arc.aiaa.org/doi/book/10.2514/4.869112" target="_blank" rel="noopener">https://arc.aiaa.org/doi/book/10.2514/4.869112</a> (Accessed: 3 December 2026).</li>
     </ol>
   </div>
 
