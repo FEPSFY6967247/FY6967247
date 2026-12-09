@@ -334,7 +334,7 @@
               const commits = await response.json();
               if (commits && commits.length > 0) {
                   const lastCommitDate = new Date(commits[0].commit.committer.date);
-                  document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString()}`;
+                  document.getElementById('last-updated').innerText = `Last Modified Time: ${lastCommitDate.toLocaleString('en-GB')}`;
               } else {
                   document.getElementById('last-updated').innerText = 'No commits found in the repository.';
               }
